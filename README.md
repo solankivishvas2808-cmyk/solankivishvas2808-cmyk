@@ -119,16 +119,6 @@ Mission: Transform Raw Data Into Insights 🚀
 
 ---
 
-<h2 align="center">🐍 CONTRIBUTION SNAKE</h2>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/solankivishvas2808-cmyk/solankivishvas2808-cmyk/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-
-</div>
-
----
-
 <h2 align="center">🌐 CONNECT WITH ME</h2>
 
 <div align="center">
