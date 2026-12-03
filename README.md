@@ -103,22 +103,6 @@ Mission: Transform Raw Data Into Insights 🚀
 
 ---
 
-<h2 align="center">📈 GITHUB ANALYTICS</h2>
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=solankivishvas2808-cmyk&show_icons=true&theme=tokyonight&hide_border=true&title_color=00F7FF&icon_color=FF00FF"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=solankivishvas2808-cmyk&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/><br/>
-
-<img width="95%" src="https://streak-stats.demolab.com?user=solankivishvas2808-cmyk&theme=tokyonight&hide_border=true&ring=00F7FF&fire=FF00FF&currStreakLabel=00F7FF"/>
-
-</div>
-
----
-
 <h2 align="center">🌐 CONNECT WITH ME</h2>
 
 <div align="center">
