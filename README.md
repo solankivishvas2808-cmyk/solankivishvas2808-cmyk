@@ -105,6 +105,12 @@ Mission: Transform Raw Data Into Insights 🚀
 
 <h2 align="center">🌐 CONNECT WITH ME</h2>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
+
 <div align="center">
 
 <a href="https://github.com/solankivishvas2808-cmyk">
