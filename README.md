@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=38&duration=2500&pause=700&color=00F7FF&center=true&vCenter=true&width=850&lines=DIVYESH+JADAV;DATA+ANALYST;WELCOME+TO+MY+DATA+WORLD" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=38&duration=2500&pause=700&color=00F7FF&center=true&vCenter=true&width=850&lines=solanki+vishvas;DATA+ANALYST;WELCOME+TO+MY+DATA+WORLD" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:050816,50:101B45,100:00F7FF&text=DATA%20ANALYTICS&fontColor=00F7FF&fontSize=42&fontAlignY=45&animation=twinkling&desc=Turning%20Data%20Into%20Insights&descAlignY=68&descSize=18" width="100%"/>
 
